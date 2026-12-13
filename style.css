@@ -3,16 +3,16 @@
   --text: #1b2430;
   --muted: #5b6676;
   --bg: #ffffff;
-  --accent: #c2570c;
+  --accent: #1a9e92;
   --rule: #e3e7ec;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #e8ecf2;
-    --muted: #9aa7bc;
-    --bg: #0b1220;
-    --accent: #ff9f43;
-    --rule: #223049;
+    --muted: #9fb3c8;
+    --bg: #0b2545;
+    --accent: #2ec4b6;
+    --rule: #244872;
   }
 }
 * { box-sizing: border-box; }
